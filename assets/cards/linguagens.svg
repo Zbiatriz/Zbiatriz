@@ -3,12 +3,12 @@
 <rect x="0.5" y="0.5" width="799" height="155" rx="14" fill="#1a0d26" stroke="#3d2352"/>
 <text x="26" y="40" fill="#ff8fd8" font-size="18" font-weight="700">₊˚⊹♡ linguagens que mais uso</text>
 <clipPath id="barra"><rect x="26" y="60" width="748" height="12" rx="6"/></clipPath><g clip-path="url(#barra)">
-<rect x="26.00" y="60" width="649.47" height="12" fill="#ff8fd8"/>
-<rect x="674.97" y="60" width="36.59" height="12" fill="#c77dff"/>
-<rect x="711.06" y="60" width="35.12" height="12" fill="#f7b2e6"/>
-<rect x="745.68" y="60" width="14.77" height="12" fill="#9d6bff"/>
-<rect x="759.95" y="60" width="5.56" height="12" fill="#ffc8dd"/>
-<rect x="765.01" y="60" width="4.54" height="12" fill="#b388eb"/>
+<rect x="26.00" y="60" width="649.55" height="12" fill="#ff8fd8"/>
+<rect x="675.05" y="60" width="36.56" height="12" fill="#c77dff"/>
+<rect x="711.11" y="60" width="35.09" height="12" fill="#f7b2e6"/>
+<rect x="745.70" y="60" width="14.76" height="12" fill="#9d6bff"/>
+<rect x="759.96" y="60" width="5.56" height="12" fill="#ffc8dd"/>
+<rect x="765.02" y="60" width="4.53" height="12" fill="#b388eb"/>
 <rect x="769.05" y="60" width="4.52" height="12" fill="#e05fc0"/>
 <rect x="773.07" y="60" width="1.43" height="12" fill="#7b5cd6"/>
 </g>
