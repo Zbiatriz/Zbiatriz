@@ -3,13 +3,13 @@
 <rect x="0.5" y="0.5" width="799" height="155" rx="14" fill="#1a0d26" stroke="#3d2352"/>
 <text x="26" y="40" fill="#ff8fd8" font-size="18" font-weight="700">₊˚⊹♡ linguagens que mais uso</text>
 <clipPath id="barra"><rect x="26" y="60" width="748" height="12" rx="6"/></clipPath><g clip-path="url(#barra)">
-<rect x="26.00" y="60" width="650.63" height="12" fill="#ff8fd8"/>
-<rect x="676.13" y="60" width="36.17" height="12" fill="#c77dff"/>
-<rect x="711.80" y="60" width="34.71" height="12" fill="#f7b2e6"/>
-<rect x="746.01" y="60" width="14.60" height="12" fill="#9d6bff"/>
-<rect x="760.11" y="60" width="5.50" height="12" fill="#ffc8dd"/>
+<rect x="26.00" y="60" width="650.71" height="12" fill="#ff8fd8"/>
+<rect x="676.21" y="60" width="36.14" height="12" fill="#c77dff"/>
+<rect x="711.85" y="60" width="34.68" height="12" fill="#f7b2e6"/>
+<rect x="746.03" y="60" width="14.59" height="12" fill="#9d6bff"/>
+<rect x="760.12" y="60" width="5.50" height="12" fill="#ffc8dd"/>
 <rect x="765.12" y="60" width="4.49" height="12" fill="#b388eb"/>
-<rect x="769.11" y="60" width="4.48" height="12" fill="#e05fc0"/>
+<rect x="769.11" y="60" width="4.47" height="12" fill="#e05fc0"/>
 <rect x="773.08" y="60" width="1.42" height="12" fill="#7b5cd6"/>
 </g>
 <g><circle cx="32" cy="98" r="6" fill="#ff8fd8"/><text x="44" y="102" fill="#f3e8ff" font-size="13.5">TypeScript <tspan fill="#c9a7e8">86.9%</tspan></text></g>
